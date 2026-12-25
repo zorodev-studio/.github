@@ -26,13 +26,10 @@
   <a href="https://github.com/zorodev-studio/finexy"><img src="assets/work-finexy.svg" width="32%" alt="Finexy: a calm, watch-only monitor for a trading account"></a>
 </p>
 
-<img src="assets/c-clients.svg" height="72" alt="Chapter 04: Client work">
+<img src="assets/c-concepts.svg" height="72" alt="Chapter 04: Concepts">
 
 <p align="center">
-  <a href="https://github.com/zorodev-studio/pnid-concept"><img src="assets/client-pnid-concept.svg" width="24%" alt="PNID.IO (client): website with WebGL and motion"></a>
-  <a href="https://github.com/zorodev-studio/byt-solution"><img src="assets/client-byt-solution.svg" width="24%" alt="BYT Solution (internship): company website"></a>
-  <a href="https://github.com/ZoroDev0/hackathon-club"><img src="assets/client-hackathon-club.svg" width="24%" alt="Hackathon Club (club): the legacy of builders"></a>
-  <a href="https://github.com/ZoroDev0/itm-sport-arena"><img src="assets/client-itm-sport-arena.svg" width="24%" alt="AEGIS ATHENA (club): esports tournament platform"></a>
+  <a href="https://github.com/zorodev-studio/pnid-concept"><img src="assets/client-pnid-concept.svg" width="32%" alt="PNID.IO (concept): website concept with WebGL and motion"></a>
 </p>
 
 <img src="assets/c-hello.svg" height="72" alt="Chapter 05: Work with us">
